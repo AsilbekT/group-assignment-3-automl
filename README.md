@@ -1,26 +1,27 @@
-# Customer Churn Prediction — TPOT AutoML Implementation
+# 📊 Customer Churn Prediction — TPOT AutoML Implementation
 
 ## 📌 Project Overview
 This project implements **Automated Machine Learning (AutoML)** using **TPOT** to build and optimize a predictive model for **customer churn detection**.  
 The dataset is **synthetic**, simulating customer behavior metrics such as recency, frequency, monetary value, engagement, and feedback indicators.  
 
-The pipeline:
-1. Generates and explores synthetic churn data.
-2. Visualizes feature relationships and correlations.
-3. Balances the dataset through **manual oversampling**.
-4. Scales features using **StandardScaler**.
-5. Applies **TPOT AutoML** with optimized settings based on research papers and earlier prototypes.
-6. Evaluates model performance using ROC AUC, precision-recall curves, confusion matrices, and threshold tuning.
+### Pipeline Steps:
+1. Generate and explore synthetic churn data.
+2. Visualize feature relationships and correlations.
+3. Balance the dataset through **manual oversampling**.
+4. Scale features using **StandardScaler**.
+5. Apply **TPOT AutoML** with optimized settings based on research papers and earlier prototypes.
+6. Evaluate model performance using ROC AUC, precision-recall curves, confusion matrices, and threshold tuning.
 
 ---
 
 ## 🎯 Problem Statement
-Customer churn poses a significant challenge for subscription-based and service-oriented businesses.  
-The goal is to **predict churn likelihood** so that proactive retention strategies can be applied before a customer leaves.  
-This project addresses:
-- Imbalanced class distribution in churn prediction datasets.
-- Model selection and hyperparameter tuning automation.
-- Threshold optimization for better alignment with business goals.
+Customer churn is a significant challenge for subscription-based and service-oriented businesses.  
+The goal is to **predict churn likelihood** so that proactive retention strategies can be applied before a customer leaves.
+
+Key challenges addressed:
+- **Imbalanced class distribution** in churn datasets.
+- **Automated model selection** and hyperparameter tuning.
+- **Threshold optimization** for better business alignment.
 
 ---
 
@@ -35,14 +36,15 @@ This project addresses:
 ---
 
 ## 📂 Project Structure
-- emergingAI_A3.ipynb # Jupyter Notebook with complete pipeline
-- tpot_best_pipeline.py # Exported TPOT pipeline
-- tpot_best_model.joblib # Serialized best pipeline model
-- requirements.txt # Project dependencies
-- README.md # Project documentation
-- feature_distributions.png # Feature boxplot visualization
-- correlation_matrix.png # Correlation heatmap visualization
-
+```
+emergingAI_A3.ipynb       # Jupyter Notebook with complete pipeline
+tpot_best_pipeline.py     # Exported TPOT pipeline
+tpot_best_model.joblib    # Serialized best pipeline model
+requirements.txt          # Project dependencies
+README.md                 # Project documentation
+feature_distributions.png # Feature boxplot visualization
+correlation_matrix.png    # Correlation heatmap visualization
+```
 
 ---
 
@@ -58,27 +60,25 @@ This project addresses:
 ---
 
 ## 🚀 Installation & Usage
-1. Clone the repository:
+1. **Clone the repository**:
 ```bash
-   git clone https://github.com/yourusername/churn-prediction-tpot.git
-   cd churn-prediction-tpot
+git clone https://github.com/yourusername/churn-prediction-tpot.git
+cd churn-prediction-tpot
 ```
 
-Install dependencies:
-
+2. **Install dependencies**:
 ```bash
 pip install -r requirements.txt
 ```
-Run the notebook:
 
-bash
+3. **Run the notebook**:
 ```bash
 jupyter notebook emergingAI_A3.ipynb
 ```
-## 📚 References
-Olson, R. S., Bartley, N., Urbanowicz, R. J., & Moore, J. H. (2016). Evaluation of a 
 
-- Tree-based Pipeline Optimization Tool for Automating Data Science.
+---
+
+## 📚 References
+- Olson, R. S., Bartley, N., Urbanowicz, R. J., & Moore, J. H. (2016). *Evaluation of a Tree-based Pipeline Optimization Tool for Automating Data Science*.
 - Customer churn prediction research papers on imbalanced classification and threshold tuning.
 - TPOT documentation: https://epistasislab.github.io/tpot/
-
